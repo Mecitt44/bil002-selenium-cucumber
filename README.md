@@ -54,7 +54,7 @@ src/test/resources/features/
 └── odeme.feature
 ```
 
-## Senaryolar (3 feature, 8 senaryo / 3 Scenario Outline, toplam 17 çalıştırma)
+## Senaryolar (3 feature, 9 senaryo — 3 Scenario Outline — toplam 17 çalıştırma)
 
 | Feature | Senaryo | Tür | Doğrulama |
 |---|---|---|---|
